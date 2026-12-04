@@ -79,7 +79,7 @@ jobs:
 
       - name: Ensure Pillow for Visual Gate
         run: |
-          python3 -c "import PIL" 2>/dev/null || python3 -m pip install --user --quiet Pillow
+          python3 -c 'import PIL' >/dev/null 2>&1 || python3 -m pip install --user --break-system-packages --quiet pillow
 
       - name: Verify 3D Asset Manifest & Docs Integrity
         working-directory: ${{ runner.temp }}/src
@@ -132,7 +132,7 @@ jobs:
           python3 Scripts/fish_release_gate.py \
             --out-dir "$RUNNER_TEMP/fish_showcase" \
             --release-tag "${{ steps.meta.outputs.release_tag }}" \
-            --commit-sha "${{ steps.meta.outputs.short_sha }}"
+            --sha "${{ steps.meta.outputs.short_sha }}"
           if [ -f "$RUNNER_TEMP/fish_showcase/RELEASE_NOTES.md" ]; then
             cat "$RUNNER_TEMP/fish_showcase/RELEASE_NOTES.md" >> "$GITHUB_STEP_SUMMARY"
           fi
