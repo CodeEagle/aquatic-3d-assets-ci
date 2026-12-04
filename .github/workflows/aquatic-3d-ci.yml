@@ -39,7 +39,7 @@ env:
 
 jobs:
   aquatic-unit-perf-release:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 45
     steps:
       - name: Checkout private Aquatic3DAssets
@@ -80,6 +80,33 @@ jobs:
       - name: Ensure Pillow for Visual Gate
         run: |
           python3 -c "import PIL" 2>/dev/null || python3 -m pip install --user --quiet Pillow
+
+      - name: Verify 3D Asset Manifest & Docs Integrity
+        working-directory: ${{ runner.temp }}/src
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          with open("Assets/MANIFEST.json", "r", encoding="utf-8") as f:
+              manifest = json.load(f)
+          missing = []
+          empty = []
+          checked = 0
+          for key, val in manifest.items():
+              if isinstance(val, list):
+                  for item in val:
+                      if isinstance(item, dict) and "path" in item:
+                          p = item["path"]
+                          checked += 1
+                          if not os.path.isfile(p):
+                              missing.append(p)
+                          elif os.path.getsize(p) <= 0:
+                              empty.append(p)
+          print(f"Manifest check: verified {checked} declared paths across Assets/, Sources/, Tools/, Tests/, Scripts/, docs/.")
+          if missing or empty:
+              print("MISSING:", missing)
+              print("EMPTY:", empty)
+              sys.exit(1)
+          PY
 
       - name: Run Aquatic3DAssets Unit & Acceptance Tests
         working-directory: ${{ runner.temp }}/src
@@ -149,7 +176,7 @@ jobs:
           fi
 
   widget-lite-compile-check:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
     steps:
       - name: Checkout private Aquatic3DAssets
