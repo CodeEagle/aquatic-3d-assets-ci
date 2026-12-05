@@ -1,0 +1,98 @@
+{
+  "avg_4fish_scene_render_ms" : 352.6886607142907,
+  "avg_bind_build_ms" : 1.2234381666677525,
+  "avg_gpu_skin_uniform_us" : 0.18975099987983413,
+  "avg_studio_card_render_ms" : 67.28082991665947,
+  "avg_triangle_count" : 7145.2,
+  "biome_summary" : [
+    {
+      "avg_triangles" : 7572,
+      "biome" : "clear_stream",
+      "depth_std_45deg" : 0.05784335359930992,
+      "max_triangles" : 7608,
+      "min_triangles" : 7500,
+      "scene_render_ms" : 411.21233400002666,
+      "species_count" : 20,
+      "title" : "江南清溪"
+    },
+    {
+      "avg_triangles" : 7635.5,
+      "biome" : "lotus_courtyard",
+      "depth_std_45deg" : 0.0589316263794899,
+      "max_triangles" : 7708,
+      "min_triangles" : 7560,
+      "scene_render_ms" : 517.9830000000152,
+      "species_count" : 20,
+      "title" : "锦庭荷池"
+    },
+    {
+      "avg_triangles" : 7652.2,
+      "biome" : "rainforest_tank",
+      "depth_std_45deg" : 0.0569794625043869,
+      "max_triangles" : 8112,
+      "min_triangles" : 7376,
+      "scene_render_ms" : 233.37345800001685,
+      "species_count" : 20,
+      "title" : "雨林草缸"
+    },
+    {
+      "avg_triangles" : 7587.6,
+      "biome" : "coral_reef",
+      "depth_std_45deg" : 0.055186379700899124,
+      "max_triangles" : 8108,
+      "min_triangles" : 6528,
+      "scene_render_ms" : 321.93849999998747,
+      "species_count" : 20,
+      "title" : "珊瑚浅海"
+    },
+    {
+      "avg_triangles" : 5402.6,
+      "biome" : "deep_oceanarium",
+      "depth_std_45deg" : 0.04359746724367142,
+      "max_triangles" : 6776,
+      "min_triangles" : 4656,
+      "scene_render_ms" : 283.16516699999283,
+      "species_count" : 20,
+      "title" : "深海水族馆"
+    },
+    {
+      "avg_triangles" : 6182.4,
+      "biome" : "polar_ice_sea",
+      "depth_std_45deg" : 0.052285466343164444,
+      "max_triangles" : 7668,
+      "min_triangles" : 4816,
+      "scene_render_ms" : 285.45820800002275,
+      "species_count" : 10,
+      "title" : "极地冰海馆"
+    },
+    {
+      "avg_triangles" : 7860.2,
+      "biome" : "abyss_twilight",
+      "depth_std_45deg" : 0.056103795766830444,
+      "max_triangles" : 9428,
+      "min_triangles" : 5312,
+      "scene_render_ms" : 415.6899579999731,
+      "species_count" : 10,
+      "title" : "深渊发光馆"
+    }
+  ],
+  "cold_build_total_ms" : 146.8125800001303,
+  "est_12_lru_cpu_mb" : 7.304893493652344,
+  "est_12_lru_gpu_mb" : 6.426658630371094,
+  "est_12_lru_total_mb" : 13.731552124023438,
+  "hot_cache_hit_avg_us" : 0.09873333302342265,
+  "invalid_mesh_count" : 0,
+  "max_bind_build_ms" : 3.2170000000064647,
+  "max_skinning_parity_error_pt" : 1.078959303413285e-05,
+  "max_triangle_count" : 9428,
+  "metal_pipeline_ready" : true,
+  "min_depth_to_height_ratio" : 0.4105391800403595,
+  "min_triangle_count" : 4656,
+  "p95_bind_build_ms" : 1.9150829999716734,
+  "p95_gpu_skin_uniform_us" : 0.2090000066345965,
+  "p95_studio_card_render_ms" : 91.55383399996708,
+  "species_count" : 120,
+  "timestamp_iso8601" : "2026-12-05T17:16:53Z",
+  "total_triangle_count_all_120" : 857424,
+  "worst_4fish_gpu_vbo_ibo_mb" : 2.296234130859375
+}

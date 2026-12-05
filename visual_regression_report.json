@@ -1,0 +1,183 @@
+{
+  "passed": true,
+  "passed_count": 16,
+  "total_quadrants": 16,
+  "specimens": [
+    {
+      "category": "Rocks",
+      "specimen": "Courtyard Quartz",
+      "passed": true,
+      "fg_fill": 0.3,
+      "ref_fg_fill": 0.343,
+      "ar_ratio": 1.1,
+      "hsv_corr": 0.919,
+      "detail_ratio": 1.02,
+      "luma_dr": 119.7
+    },
+    {
+      "category": "Rocks",
+      "specimen": "Moss Stream Rock",
+      "passed": true,
+      "fg_fill": 0.399,
+      "ref_fg_fill": 0.376,
+      "ar_ratio": 1.02,
+      "hsv_corr": 0.577,
+      "detail_ratio": 0.8,
+      "luma_dr": 130.8
+    },
+    {
+      "category": "Rocks",
+      "specimen": "Taihu Scholar",
+      "passed": true,
+      "fg_fill": 0.341,
+      "ref_fg_fill": 0.323,
+      "ar_ratio": 1.28,
+      "hsv_corr": 0.841,
+      "detail_ratio": 0.94,
+      "luma_dr": 165.9
+    },
+    {
+      "category": "Rocks",
+      "specimen": "Shale & Basalt",
+      "passed": true,
+      "fg_fill": 0.301,
+      "ref_fg_fill": 0.363,
+      "ar_ratio": 1.03,
+      "hsv_corr": 0.761,
+      "detail_ratio": 0.94,
+      "luma_dr": 111.2
+    },
+    {
+      "category": "Lotus",
+      "specimen": "Lotus Blossom",
+      "passed": true,
+      "fg_fill": 0.352,
+      "ref_fg_fill": 0.407,
+      "ar_ratio": 1.13,
+      "hsv_corr": 0.67,
+      "detail_ratio": 0.81,
+      "luma_dr": 63.0
+    },
+    {
+      "category": "Lotus",
+      "specimen": "Ruffled Pad",
+      "passed": true,
+      "fg_fill": 0.279,
+      "ref_fg_fill": 0.333,
+      "ar_ratio": 1.6,
+      "hsv_corr": 0.527,
+      "detail_ratio": 0.68,
+      "luma_dr": 74.7
+    },
+    {
+      "category": "Lotus",
+      "specimen": "Bud & Shoot",
+      "passed": true,
+      "fg_fill": 0.193,
+      "ref_fg_fill": 0.13,
+      "ar_ratio": 1.25,
+      "hsv_corr": 0.728,
+      "detail_ratio": 0.57,
+      "luma_dr": 143.6
+    },
+    {
+      "category": "Lotus",
+      "specimen": "Coin+Duckweed+Val",
+      "passed": true,
+      "fg_fill": 0.133,
+      "ref_fg_fill": 0.222,
+      "ar_ratio": 1.4,
+      "hsv_corr": 0.888,
+      "detail_ratio": 1.36,
+      "luma_dr": 151.5
+    },
+    {
+      "category": "Freshwater Fish",
+      "specimen": "#034 Kohaku Koi",
+      "passed": true,
+      "fg_fill": 0.14,
+      "ref_fg_fill": 0.286,
+      "ar_ratio": 1.5,
+      "hsv_corr": 0.81,
+      "detail_ratio": 0.99,
+      "luma_dr": 165.6
+    },
+    {
+      "category": "Freshwater Fish",
+      "specimen": "#033 High-Fin",
+      "passed": true,
+      "fg_fill": 0.162,
+      "ref_fg_fill": 0.257,
+      "ar_ratio": 1.12,
+      "hsv_corr": 0.884,
+      "detail_ratio": 0.86,
+      "luma_dr": 85.2
+    },
+    {
+      "category": "Freshwater Fish",
+      "specimen": "#052 Altum Angel",
+      "passed": true,
+      "fg_fill": 0.174,
+      "ref_fg_fill": 0.255,
+      "ar_ratio": 1.41,
+      "hsv_corr": 0.9,
+      "detail_ratio": 1.06,
+      "luma_dr": 166.5
+    },
+    {
+      "category": "Freshwater Fish",
+      "specimen": "#053 Discus",
+      "passed": true,
+      "fg_fill": 0.282,
+      "ref_fg_fill": 0.382,
+      "ar_ratio": 1.33,
+      "hsv_corr": 0.837,
+      "detail_ratio": 0.64,
+      "luma_dr": 93.3
+    },
+    {
+      "category": "Marine Fish",
+      "specimen": "#061 Clownfish",
+      "passed": true,
+      "fg_fill": 0.162,
+      "ref_fg_fill": 0.307,
+      "ar_ratio": 1.31,
+      "hsv_corr": 0.905,
+      "detail_ratio": 1.02,
+      "luma_dr": 176.2
+    },
+    {
+      "category": "Marine Fish",
+      "specimen": "#063 Blue Tang",
+      "passed": true,
+      "fg_fill": 0.168,
+      "ref_fg_fill": 0.279,
+      "ar_ratio": 1.21,
+      "hsv_corr": 0.987,
+      "detail_ratio": 0.9,
+      "luma_dr": 62.3
+    },
+    {
+      "category": "Marine Fish",
+      "specimen": "#078 Lionfish",
+      "passed": true,
+      "fg_fill": 0.168,
+      "ref_fg_fill": 0.382,
+      "ar_ratio": 1.49,
+      "hsv_corr": 0.905,
+      "detail_ratio": 0.7,
+      "luma_dr": 174.7
+    },
+    {
+      "category": "Marine Fish",
+      "specimen": "#066 Moorish Idol",
+      "passed": true,
+      "fg_fill": 0.21,
+      "ref_fg_fill": 0.303,
+      "ar_ratio": 1.08,
+      "hsv_corr": 0.758,
+      "detail_ratio": 0.95,
+      "luma_dr": 192.1
+    }
+  ]
+}

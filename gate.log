@@ -1,0 +1,22 @@
+[visual_regression_gate] PASS (16/16)
+  [OK  ] Rocks / Courtyard Quartz: {'category': 'Rocks', 'specimen': 'Courtyard Quartz', 'passed': True, 'fg_fill': 0.3, 'ref_fg_fill': 0.343, 'ar_ratio': 1.1, 'hsv_corr': 0.919, 'detail_ratio': 1.02, 'luma_dr': 119.7}
+  [OK  ] Rocks / Moss Stream Rock: {'category': 'Rocks', 'specimen': 'Moss Stream Rock', 'passed': True, 'fg_fill': 0.399, 'ref_fg_fill': 0.376, 'ar_ratio': 1.02, 'hsv_corr': 0.577, 'detail_ratio': 0.8, 'luma_dr': 130.8}
+  [OK  ] Rocks / Taihu Scholar: {'category': 'Rocks', 'specimen': 'Taihu Scholar', 'passed': True, 'fg_fill': 0.341, 'ref_fg_fill': 0.323, 'ar_ratio': 1.28, 'hsv_corr': 0.841, 'detail_ratio': 0.94, 'luma_dr': 165.9}
+  [OK  ] Rocks / Shale & Basalt: {'category': 'Rocks', 'specimen': 'Shale & Basalt', 'passed': True, 'fg_fill': 0.301, 'ref_fg_fill': 0.363, 'ar_ratio': 1.03, 'hsv_corr': 0.761, 'detail_ratio': 0.94, 'luma_dr': 111.2}
+  [OK  ] Lotus / Lotus Blossom: {'category': 'Lotus', 'specimen': 'Lotus Blossom', 'passed': True, 'fg_fill': 0.352, 'ref_fg_fill': 0.407, 'ar_ratio': 1.13, 'hsv_corr': 0.67, 'detail_ratio': 0.81, 'luma_dr': 63.0}
+  [OK  ] Lotus / Ruffled Pad: {'category': 'Lotus', 'specimen': 'Ruffled Pad', 'passed': True, 'fg_fill': 0.279, 'ref_fg_fill': 0.333, 'ar_ratio': 1.6, 'hsv_corr': 0.527, 'detail_ratio': 0.68, 'luma_dr': 74.7}
+  [OK  ] Lotus / Bud & Shoot: {'category': 'Lotus', 'specimen': 'Bud & Shoot', 'passed': True, 'fg_fill': 0.193, 'ref_fg_fill': 0.13, 'ar_ratio': 1.25, 'hsv_corr': 0.728, 'detail_ratio': 0.57, 'luma_dr': 143.6}
+  [OK  ] Lotus / Coin+Duckweed+Val: {'category': 'Lotus', 'specimen': 'Coin+Duckweed+Val', 'passed': True, 'fg_fill': 0.133, 'ref_fg_fill': 0.222, 'ar_ratio': 1.4, 'hsv_corr': 0.888, 'detail_ratio': 1.36, 'luma_dr': 151.5}
+  [OK  ] Freshwater Fish / #034 Kohaku Koi: {'category': 'Freshwater Fish', 'specimen': '#034 Kohaku Koi', 'passed': True, 'fg_fill': 0.14, 'ref_fg_fill': 0.286, 'ar_ratio': 1.5, 'hsv_corr': 0.81, 'detail_ratio': 0.99, 'luma_dr': 165.6}
+  [OK  ] Freshwater Fish / #033 High-Fin: {'category': 'Freshwater Fish', 'specimen': '#033 High-Fin', 'passed': True, 'fg_fill': 0.162, 'ref_fg_fill': 0.257, 'ar_ratio': 1.12, 'hsv_corr': 0.884, 'detail_ratio': 0.86, 'luma_dr': 85.2}
+  [OK  ] Freshwater Fish / #052 Altum Angel: {'category': 'Freshwater Fish', 'specimen': '#052 Altum Angel', 'passed': True, 'fg_fill': 0.174, 'ref_fg_fill': 0.255, 'ar_ratio': 1.41, 'hsv_corr': 0.9, 'detail_ratio': 1.06, 'luma_dr': 166.5}
+  [OK  ] Freshwater Fish / #053 Discus: {'category': 'Freshwater Fish', 'specimen': '#053 Discus', 'passed': True, 'fg_fill': 0.282, 'ref_fg_fill': 0.382, 'ar_ratio': 1.33, 'hsv_corr': 0.837, 'detail_ratio': 0.64, 'luma_dr': 93.3}
+  [OK  ] Marine Fish / #061 Clownfish: {'category': 'Marine Fish', 'specimen': '#061 Clownfish', 'passed': True, 'fg_fill': 0.162, 'ref_fg_fill': 0.307, 'ar_ratio': 1.31, 'hsv_corr': 0.905, 'detail_ratio': 1.02, 'luma_dr': 176.2}
+  [OK  ] Marine Fish / #063 Blue Tang: {'category': 'Marine Fish', 'specimen': '#063 Blue Tang', 'passed': True, 'fg_fill': 0.168, 'ref_fg_fill': 0.279, 'ar_ratio': 1.21, 'hsv_corr': 0.987, 'detail_ratio': 0.9, 'luma_dr': 62.3}
+  [OK  ] Marine Fish / #078 Lionfish: {'category': 'Marine Fish', 'specimen': '#078 Lionfish', 'passed': True, 'fg_fill': 0.168, 'ref_fg_fill': 0.382, 'ar_ratio': 1.49, 'hsv_corr': 0.905, 'detail_ratio': 0.7, 'luma_dr': 174.7}
+  [OK  ] Marine Fish / #066 Moorish Idol: {'category': 'Marine Fish', 'specimen': '#066 Moorish Idol', 'passed': True, 'fg_fill': 0.21, 'ref_fg_fill': 0.303, 'ar_ratio': 1.08, 'hsv_corr': 0.758, 'detail_ratio': 0.95, 'luma_dr': 192.1}
+[fish_release_gate] PASS (4/4)
+  [OK] performance_and_memory_budget: {'species_count': 120, 'invalid_mesh_count': 0, 'tris_range': [4656, 9428], 'min_depth_ratio': 0.411, 'max_parity_err_pt': 1e-05, 'avg_bind_ms': 1.22, 'avg_skin_uniform_us': 0.19, 'lru_12_total_mb': 13.73}
+  [OK] all_120_individual_fish_screenshots: {'verified_count': 120, 'failures': []}
+  [OK] seven_biome_sheets_and_hero_turntable: {'expected_sheets': 14, 'failures': []}
+  [OK] nb2_visual_regression_16_quadrants: {'passed_quadrants': 16, 'total_quadrants': 16}

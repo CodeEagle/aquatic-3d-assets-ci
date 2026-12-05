@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "passed_count": 4,
+  "total_checks": 4,
+  "checks": [
+    {
+      "name": "performance_and_memory_budget",
+      "passed": true,
+      "value": {
+        "species_count": 120,
+        "invalid_mesh_count": 0,
+        "tris_range": [
+          4656,
+          9428
+        ],
+        "min_depth_ratio": 0.411,
+        "max_parity_err_pt": 1e-05,
+        "avg_bind_ms": 1.22,
+        "avg_skin_uniform_us": 0.19,
+        "lru_12_total_mb": 13.73
+      },
+      "threshold": "120 species, 0 invalid, tris 2400..16000, depth>=0.22, parity<0.05pt, bind<=25ms, skin<=100us, 12-LRU<=16MB"
+    },
+    {
+      "name": "all_120_individual_fish_screenshots",
+      "passed": true,
+      "value": {
+        "verified_count": 120,
+        "failures": []
+      },
+      "threshold": "120 valid non-blank PNGs (width >= 600px, stddev >= 10.0)"
+    },
+    {
+      "name": "seven_biome_sheets_and_hero_turntable",
+      "passed": true,
+      "value": {
+        "expected_sheets": 14,
+        "failures": []
+      },
+      "threshold": "All 7 biome contact sheets, 12-hero 4-view sheet, and prop studio/turntable sheets present and non-blank"
+    },
+    {
+      "name": "nb2_visual_regression_16_quadrants",
+      "passed": true,
+      "value": {
+        "passed_quadrants": 16,
+        "total_quadrants": 16
+      },
+      "threshold": "All 16 NB2 reference quadrants (4 Rocks, 4 Lotus, 4 Freshwater, 4 Marine) pass HSV/Detail/DR/Aspect gate"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+Building for production...
+[0/11] /Users/runner/work/_temp/src/.build/arm64-apple-macosx/release/Aquatic3DAssetsPackageTests.derived/runner.swift
+[1/11] Write sources
+[5/11] Copying Textures
+[6/11] Write swift-version--79AA4F9932D1E87A.txt
+[8/12] Compiling Aquatic3DAssets Aquatic3DAssetsResources.swift
+/Users/runner/work/_temp/src/Sources/Aquatic3DAssets/KoiSpeciesEncyclopediaAnatomy.swift:158:13: warning: variable 'tailPower' was never mutated; consider changing to 'let' constant
+ 156 |         var ventralPeakU: Float = 0.32
+ 157 |         var snoutPower: Float = 0.82
+ 158 |         var tailPower: Float = 1.56
+     |             `- warning: variable 'tailPower' was never mutated; consider changing to 'let' constant
+ 159 |         var peduncleMin: Float = 0.21
+ 160 |         var xFront: Float = 0.48
+[9/14] Compiling FishCatalogShowcase main.swift
+[9/14] Write Objects.LinkFileList
+[10/14] Linking FishCatalogShowcase
+[12/14] Compiling Aquatic3DAssetsTests KoiTrue3DAcceptanceTests.swift
+[13/15] Compiling Aquatic3DAssetsPackageTests runner.swift
+[13/15] Write Objects.LinkFileList
+[14/15] Linking Aquatic3DAssetsPackageTests
+Build complete! (85.14s)
+Test Suite 'All tests' started at 2026-12-05 17:15:39.985.
+Test Suite 'Aquatic3DAssetsPackageTests.xctest' started at 2026-12-05 17:15:39.987.
+Test Suite 'KoiTrue3DAcceptanceTests' started at 2026-12-05 17:15:39.987.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAbyssTenSpeciesAnatomyAndMagmaGlowMeshes]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAbyssTenSpeciesAnatomyAndMagmaGlowMeshes]' passed (0.021 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAll120SpeciesAreClosed3DSkeletalMeshes]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAll120SpeciesAreClosed3DSkeletalMeshes]' passed (1.465 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAllBiomes3DSpineCollisionZeroPenetrationOver1200Frames]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAllBiomes3DSpineCollisionZeroPenetrationOver1200Frames]' passed (0.319 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAllSevenBiomesHaveDistinctTrue3DMeshesAndCrystalThickness]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testAllSevenBiomesHaveDistinctTrue3DMeshesAndCrystalThickness]' passed (0.046 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testContinuousMultiAngleDepthBufferAndYawParallax]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testContinuousMultiAngleDepthBufferAndYawParallax]' passed (2.626 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testProceduralMicroNormalAtlasCourtyardPMREMWaveFieldAndSelectiveBloom]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testProceduralMicroNormalAtlasCourtyardPMREMWaveFieldAndSelectiveBloom]' passed (0.852 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testReusable3DPondRuntimeNavigationWaterAndMultiSpeciesBehavior]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testReusable3DPondRuntimeNavigationWaterAndMultiSpeciesBehavior]' passed (0.126 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testSaltlineGPUResidentHardscapeAnd8BoneSkinningParity]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testSaltlineGPUResidentHardscapeAnd8BoneSkinningParity]' passed (0.057 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testZeroModelMutationAnd360DegreeDynamicWallTransparency]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiTrue3DAcceptanceTests testZeroModelMutationAnd360DegreeDynamicWallTransparency]' passed (2.642 seconds).
+Test Suite 'KoiTrue3DAcceptanceTests' passed at 2026-12-05 17:15:48.141.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 8.153 (8.153) seconds
+Test Suite 'KoiVisualCriticAssertionTests' started at 2026-12-05 17:15:48.141.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testAll120SpeciesAndRocksMaintain3DNormalDispersionAndCurvature]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testAll120SpeciesAndRocksMaintain3DNormalDispersionAndCurvature]' passed (0.122 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testMultiMaterialAndWetDryRoughnessContrastIntervals]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testMultiMaterialAndWetDryRoughnessContrastIntervals]' passed (0.009 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testProceduralMicroNormalAtlasVarianceAndTileSeamContinuity]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testProceduralMicroNormalAtlasVarianceAndTileSeamContinuity]' passed (0.000 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testRenderedStudioSilhouetteCompactnessAndAntiPlasticShading]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testRenderedStudioSilhouetteCompactnessAndAntiPlasticShading]' passed (0.358 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testSpeciesAndHardscapeAttachmentMinimumClearance]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testSpeciesAndHardscapeAttachmentMinimumClearance]' passed (0.412 seconds).
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testVisualCriticEvaluatorCatchesSyntheticVisualDefects]' started.
+Test Case '-[Aquatic3DAssetsTests.KoiVisualCriticAssertionTests testVisualCriticEvaluatorCatchesSyntheticVisualDefects]' passed (0.000 seconds).
+Test Suite 'KoiVisualCriticAssertionTests' passed at 2026-12-05 17:15:49.043.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.902 (0.902) seconds
+Test Suite 'Aquatic3DAssetsPackageTests.xctest' passed at 2026-12-05 17:15:49.043.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 9.055 (9.056) seconds
+Test Suite 'All tests' passed at 2026-12-05 17:15:49.043.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 9.055 (9.058) seconds
+◇ Test run started.
+↳ Testing Library Version: 124.4
+↳ Target Platform: arm64e-apple-macos14.0
+✔ Test run with 0 tests passed after 0.001 seconds.
