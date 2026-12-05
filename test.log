@@ -1,0 +1,31 @@
+Building for production...
+[0/11] Write sources
+[1/11] /Users/runner/work/_temp/src/.build/arm64-apple-macosx/release/Aquatic3DAssetsPackageTests.derived/runner.swift
+[2/11] Write sources
+[5/11] Copying Textures
+[6/11] Write swift-version--79AA4F9932D1E87A.txt
+[8/12] Compiling Aquatic3DAssets Aquatic3DAssetsResources.swift
+/Users/runner/work/_temp/src/Sources/Aquatic3DAssets/KoiHardscapeAssetCatalog.swift:1716:18: error: cannot convert value of type 'SIMD2<Float>' to expected argument type 'Float'
+1714 |         let c0J = 0.94 + 0.08 * sinf(Float(s) * 2.3 + totalYaw)
+1715 |         let c1J = 0.94 + 0.08 * sinf(Float((s + 1) % sides) * 2.3 + totalYaw)
+1716 |         let pA = SIMD2<Float>(cosf(a0), sinf(a0)) * (radius * c0J)
+     |                  `- error: cannot convert value of type 'SIMD2<Float>' to expected argument type 'Float'
+1717 |         let pB = SIMD2<Float>(cosf(a1), sinf(a1)) * (radius * c1J)
+1718 |         localXY.append(pA * (1.0 - chamfer) + pB * chamfer)
+
+/Users/runner/work/_temp/src/Sources/Aquatic3DAssets/KoiHardscapeAssetCatalog.swift:1717:18: error: cannot convert value of type 'SIMD2<Float>' to expected argument type 'Float'
+1715 |         let c1J = 0.94 + 0.08 * sinf(Float((s + 1) % sides) * 2.3 + totalYaw)
+1716 |         let pA = SIMD2<Float>(cosf(a0), sinf(a0)) * (radius * c0J)
+1717 |         let pB = SIMD2<Float>(cosf(a1), sinf(a1)) * (radius * c1J)
+     |                  `- error: cannot convert value of type 'SIMD2<Float>' to expected argument type 'Float'
+1718 |         localXY.append(pA * (1.0 - chamfer) + pB * chamfer)
+1719 |         localXY.append(pA * chamfer + pB * (1.0 - chamfer))
+
+/Users/runner/work/_temp/src/Sources/Aquatic3DAssets/KoiSpeciesEncyclopediaAnatomy.swift:158:13: warning: variable 'tailPower' was never mutated; consider changing to 'let' constant
+ 156 |         var ventralPeakU: Float = 0.32
+ 157 |         var snoutPower: Float = 0.82
+ 158 |         var tailPower: Float = 1.56
+     |             `- warning: variable 'tailPower' was never mutated; consider changing to 'let' constant
+ 159 |         var peduncleMin: Float = 0.21
+ 160 |         var xFront: Float = 0.48
+error: fatalError
