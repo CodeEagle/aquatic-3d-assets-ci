@@ -2,7 +2,8 @@ name: Aquatic 3D Assets CI & Release
 
 on:
   push:
-    branches: [main]
+    # `claude/**` pushes verify the same-named Aquatic3DAssets branch before its pull request merges.
+    branches: [main, "claude/**"]
   workflow_dispatch:
     inputs:
       source_ref:
@@ -57,7 +58,7 @@ jobs:
           chmod 600 "$RUNNER_TEMP/id_aquatic_ed25519"
           export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/id_aquatic_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           rm -rf "$RUNNER_TEMP/src"
-          git clone --depth=1 --branch "${{ inputs.source_ref || 'main' }}" git@github.com:CodeEagle/Aquatic3DAssets.git "$RUNNER_TEMP/src" >/dev/null 2>&1
+          git clone --depth=1 --branch "${{ inputs.source_ref || github.ref_name }}" git@github.com:CodeEagle/Aquatic3DAssets.git "$RUNNER_TEMP/src" >/dev/null 2>&1
           if [ -n "${{ inputs.source_sha }}" ]; then
             git -C "$RUNNER_TEMP/src" fetch --depth=1 origin "${{ inputs.source_sha }}" >/dev/null 2>&1
             git -C "$RUNNER_TEMP/src" checkout --detach "${{ inputs.source_sha }}" >/dev/null 2>&1
@@ -138,7 +139,7 @@ jobs:
           fi
 
       - name: Publish Performance Report & All 120 Fish Screenshots to GitHub Release
-        if: ${{ (github.event_name == 'push' || (inputs.run_showcase_release && inputs.publish_release)) }}
+        if: ${{ ((github.event_name == 'push' && github.ref_name == 'main') || (inputs.run_showcase_release && inputs.publish_release)) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -183,7 +184,7 @@ jobs:
           chmod 600 "$RUNNER_TEMP/id_aquatic_ed25519"
           export GIT_SSH_COMMAND="ssh -i $RUNNER_TEMP/id_aquatic_ed25519 -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
           rm -rf "$RUNNER_TEMP/src"
-          git clone --depth=1 --branch "${{ inputs.source_ref || 'main' }}" git@github.com:CodeEagle/Aquatic3DAssets.git "$RUNNER_TEMP/src" >/dev/null 2>&1
+          git clone --depth=1 --branch "${{ inputs.source_ref || github.ref_name }}" git@github.com:CodeEagle/Aquatic3DAssets.git "$RUNNER_TEMP/src" >/dev/null 2>&1
           if [ -n "${{ inputs.source_sha }}" ]; then
             git -C "$RUNNER_TEMP/src" fetch --depth=1 origin "${{ inputs.source_sha }}" >/dev/null 2>&1
             git -C "$RUNNER_TEMP/src" checkout --detach "${{ inputs.source_sha }}" >/dev/null 2>&1
