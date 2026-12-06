@@ -137,20 +137,6 @@ jobs:
             cat "$RUNNER_TEMP/fish_showcase/RELEASE_NOTES.md" >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      - name: Upload Actions Artifacts
-        if: ${{ !cancelled() && (github.event_name == 'push' || inputs.run_showcase_release) }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: aquatic-3d-showcase-${{ steps.meta.outputs.short_sha }}
-          path: |
-            ${{ runner.temp }}/fish_showcase/fish_perf_benchmark.json
-            ${{ runner.temp }}/fish_showcase/fish_release_gate_report.json
-            ${{ runner.temp }}/fish_showcase/visual_regression_report.json
-            ${{ runner.temp }}/fish_showcase/RELEASE_NOTES.md
-            ${{ runner.temp }}/fish_showcase/sheets/
-            ${{ runner.temp }}/fish_showcase/all_120_fish_individual_pngs.zip
-          retention-days: 14
-
       - name: Publish Performance Report & All 120 Fish Screenshots to GitHub Release
         if: ${{ (github.event_name == 'push' || (inputs.run_showcase_release && inputs.publish_release)) }}
         env:
