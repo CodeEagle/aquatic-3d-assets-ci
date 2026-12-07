@@ -11,6 +11,11 @@ Public GitHub Actions CI, 120-species 3D performance benchmark gate, WidgetKit l
   4. Runs `Scripts/fish_release_gate.py` and publishes all benchmark JSONs & screenshots to GitHub Releases on this public repository.
   5. Verifies `swift build -c release --target Aquatic3DAssets -Xswiftc -DKOI_WIDGET_EXTENSION` stays Jetsam-safe and warning/error free.
 
+## Triggers
+
+- Pushes to `main` build `Aquatic3DAssets` `main` and publish the benchmark release.
+- Pushes to `claude/**` build the `Aquatic3DAssets` branch with the same name, so a change is verified before its pull request merges; these runs never publish a release.
+
 ## Trigger Manually
 
 ```bash
